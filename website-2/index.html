@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hannah - Frontend Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Hannah - Passionate Frontend Developer specializing in modern web technologies and user-friendly experiences."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Popup Message -->
+    <div id="popup-overlay" class="popup-overlay">
+      <div class="popup-message">
+        <i class="ri-check-double-line"></i>
+        <h3>Message Sent Successfully!</h3>
+        <p>
+          Thank you for reaching out. I'll get back to you as soon as possible.
+        </p>
+        <button class="popup-close-btn" onclick="closePopup()">Close</button>
+      </div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav id="navbar" role="navigation" aria-label="Main navigation">
+      <div class="logo">
+        <h1>Han<span>nah</span></h1>
+      </div>
+
+      <ul class="navlink">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="contact-button">
+        <button type="button">Let's Talk</button>
+      </div>
+
+      <div class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <section id="home" class="hero-section">
+        <div class="hero-section-left-text">
+          <h2>Hello, I'm</h2>
+          <h1>
+            <span>Hannah</span><br />
+            Frontend Developer
+          </h1>
+          <p>
+            Passionate about creating beautiful, responsive, and user-friendly
+            web experiences. I specialize in modern frontend technologies and
+            love bringing creative designs to life through clean, efficient
+            code.
+          </p>
+          <div class="btn-group">
+            <a href="#contact" class="btn1">Hire Me</a>
+            <a href="#about" class="btn2">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero-section-right-image">
+          <div class="image-container">
+            <img
+              src="../../assets/Chica Cool.jpg"
+              alt="Hannah - Frontend Developer portrait"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="about-container">
+          <div class="about-header">
+            <h2>About <span>Me</span></h2>
+            <h1>Creative <span>Developer</span></h1>
+            <p>
+              With over 3 years of experience in frontend development, I've had
+              the privilege of working with diverse clients and projects. My
+              expertise spans across modern frameworks and libraries, with a
+              keen eye for design and user experience.
+            </p>
+          </div>
+
+          <div class="about-content">
+            <div class="about-image">
+              <div class="image-container">
+                <img
+                  src="../../assets/Chica Cool.jpg"
+                  alt="Hannah working on development projects"
+                />
+              </div>
+            </div>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-number">3+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">30+</div>
+                <div class="stat-label">Happy Clients</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support Available</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-section">
+            <div class="skills-header">
+              <h3>Technical <span>Skills</span></h3>
+              <p>
+                Technologies and tools I work with to bring your ideas to life
+              </p>
+            </div>
+
+            <div class="skills-grid">
+              <div class="skill-item">
+                <i class="ri-html5-fill" aria-hidden="true"></i>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-item">
+                <i class="ri-css3-fill" aria-hidden="true"></i>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-item">
+                <i class="ri-javascript-fill" aria-hidden="true"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-item">
+                <i class="ri-reactjs-fill" aria-hidden="true"></i>
+                <span>React</span>
+              </div>
+              <div class="skill-item">
+                <i class="ri-vuejs-fill" aria-hidden="true"></i>
+                <span>Vue.js</span>
+              </div>
+              <div class="skill-item">
+                <i class="ri-nodejs-fill" aria-hidden="true"></i>
+                <span>Node.js</span>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <a href="#projects" class="view-projects-btn">View My Work</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="services">
+        <h1>My <span>Services</span></h1>
+        <p>
+          I offer comprehensive frontend development services to help bring your
+          digital vision to life. From responsive web design to modern web
+          applications, I've got you covered.
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="ri-code-s-slash-line" aria-hidden="true"></i>
+            <h3>Web Development</h3>
+            <p>
+              Custom websites and web applications built with modern
+              technologies. Clean, semantic code that's optimized for
+              performance and SEO.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="ri-smartphone-line" aria-hidden="true"></i>
+            <h3>Responsive Design</h3>
+            <p>
+              Mobile-first approach ensuring your website looks perfect on all
+              devices. From smartphones to desktops, your users will have a
+              seamless experience.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="ri-palette-line" aria-hidden="true"></i>
+            <h3>UI/UX Implementation</h3>
+            <p>
+              Converting designs into pixel-perfect, interactive user
+              interfaces. Focus on usability, accessibility, and modern design
+              principles.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="ri-rocket-line" aria-hidden="true"></i>
+            <h3>Performance Optimization</h3>
+            <p>
+              Speed optimization and performance tuning to ensure fast loading
+              times. Better user experience leads to better business results.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="ri-tools-line" aria-hidden="true"></i>
+            <h3>Maintenance & Support</h3>
+            <p>
+              Ongoing website maintenance, updates, and technical support. Keep
+              your website secure, updated, and running smoothly.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="ri-search-eye-line" aria-hidden="true"></i>
+            <h3>SEO Optimization</h3>
+            <p>
+              Technical SEO implementation to improve your website's search
+              rankings. Clean code structure and optimized performance for
+              better visibility.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h1>Featured <span>Projects</span></h1>
+        <p>
+          Here are some of my recent projects that showcase my skills and
+          expertise in frontend development. Each project represents a unique
+          challenge and solution.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <i class="ri-shopping-cart-line" aria-hidden="true"></i>
+            </div>
+            <div class="project-content">
+              <h3>E-commerce Platform</h3>
+              <p>
+                A modern e-commerce website with shopping cart functionality,
+                product filtering, and responsive design. Built with focus on
+                user experience and conversion optimization.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">Live Demo</a>
+                <a href="#" class="project-link">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <i class="ri-palette-line" aria-hidden="true"></i>
+            </div>
+            <div class="project-content">
+              <h3>Creative Portfolio</h3>
+              <p>
+                A stunning portfolio website for a creative agency featuring
+                smooth animations, interactive elements, and a modern design
+                that showcases their work beautifully.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Animations</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">Live Demo</a>
+                <a href="#" class="project-link">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <i class="ri-bar-chart-line" aria-hidden="true"></i>
+            </div>
+            <div class="project-content">
+              <h3>Analytics Dashboard</h3>
+              <p>
+                A comprehensive analytics dashboard with data visualization,
+                real-time updates, and intuitive user interface. Perfect for
+                monitoring business metrics and KPIs.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Charts.js</span>
+                <span class="tech-tag">CSS Grid</span>
+                <span class="tech-tag">API Integration</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">Live Demo</a>
+                <a href="#" class="project-link">View Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-me">
+        <div class="contact">
+          <h1>Get In <span>Touch</span></h1>
+        </div>
+
+        <div class="form-container">
+          <form id="contact-form" onsubmit="handleFormSubmit(event)">
+            <input
+              type="text"
+              name="fullname"
+              placeholder="Full Name"
+              required
+              aria-label="Full Name"
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Email Address"
+              required
+              aria-label="Email Address"
+            />
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Phone Number"
+              required
+              aria-label="Phone Number"
+            />
+            <input
+              type="text"
+              name="subject"
+              placeholder="Subject"
+              required
+              aria-label="Subject"
+            />
+            <textarea
+              name="message"
+              placeholder="Your Message"
+              rows="6"
+              required
+              aria-label="Your Message"
+            ></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer role="contentinfo">
+      <ul class="icons">
+        <li>
+          <a href="#" aria-label="Follow me on Instagram"
+            ><i class="ri-instagram-fill" aria-hidden="true"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" aria-label="Follow me on Twitter"
+            ><i class="ri-twitter-fill" aria-hidden="true"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" aria-label="Connect with me on LinkedIn"
+            ><i class="ri-linkedin-fill" aria-hidden="true"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" aria-label="View my GitHub profile"
+            ><i class="ri-github-fill" aria-hidden="true"></i
+          ></a>
+        </li>
+      </ul>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Privacy</a>
+      </nav>
+
+      <div class="made-by">
+        <p>&copy; 2024 Hannah. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

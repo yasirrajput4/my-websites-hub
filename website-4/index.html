@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="QWEry - Your trusted partner in creating unforgettable travel experiences. Discover the world's most breathtaking destinations with our expert travel planning services."
+    />
+    <title>QWEry - Travel & Adventure</title>
+
+    <!-- Preload critical resources -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      as="style"
+    />
+    <link
+      rel="preload"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      as="style"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Remix Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!-- Image Lightbox -->
+    <div class="lightbox" role="dialog" aria-label="Image preview">
+      <img src="" alt="Enlarged image preview" />
+      <button class="lightbox-close" aria-label="Close lightbox">
+        <i class="ri-close-line"></i>
+      </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="logo">
+        <h3>QWE<span>ry</span></h3>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navlink">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#holiday">Holiday</a></li>
+        <li><a href="#tours">Tours</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li><a href="#explore">Explore</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <ul class="social-link">
+        <li><a href="#" aria-label="Follow us">Follow us</a></li>
+        <li>
+          <a href="#" aria-label="Instagram"
+            ><i class="ri-instagram-fill"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+        </li>
+        <li>
+          <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="hero" class="hero-image">
+        <div class="hero-image-text">
+          <span>Premium Travel Experiences</span>
+          <h3>Where Dreams Become Destinations</h3>
+          <p>
+            Embark on extraordinary journeys curated by travel experts. From
+            pristine beaches to majestic mountains, discover handpicked
+            destinations that transform your wanderlust into unforgettable
+            memories.
+          </p>
+          <a href="#explore" class="btn-submit">Begin Your Journey</a>
+        </div>
+      </section>
+
+      <!-- Five Image Section -->
+      <section id="holiday" class="five-image">
+        <div class="image">
+          <img
+            src="../../assets/nap1.jpg"
+            alt="Mountain Hiking Adventure"
+            loading="lazy"
+          />
+          <h3>Mountain Trek</h3>
+          <p>Conquer peaks and discover breathtaking alpine vistas</p>
+        </div>
+        <div class="image">
+          <img
+            src="../../assets/nap2.jpg"
+            alt="Traditional Market Experience"
+            loading="lazy"
+          />
+          <h3>Local Markets</h3>
+          <p>Immerse in vibrant cultures and authentic traditions</p>
+        </div>
+        <div class="image">
+          <img
+            src="../../assets/nap3.jpg"
+            alt="Forest Nature Walk"
+            loading="lazy"
+          />
+          <h3>Forest Trails</h3>
+          <p>Explore serene woodlands and natural wonders</p>
+        </div>
+        <div class="image">
+          <img
+            src="../../assets/nap4.jpg"
+            alt="Urban City Exploration"
+            loading="lazy"
+          />
+          <h3>City Life</h3>
+          <p>Experience modern urban culture and architecture</p>
+        </div>
+        <div class="image">
+          <img
+            src="../../assets/nap5.jpg"
+            alt="Coastal Beach Paradise"
+            loading="lazy"
+          />
+          <h3>Beach Escape</h3>
+          <p>Relax on pristine shores and crystal waters</p>
+        </div>
+      </section>
+
+      <!-- Left Right Section -->
+      <section class="left-right-part">
+        <div class="left-parr-image">
+          <img
+            src="../../assets/h1.png"
+            alt="Luxury Travel Experience"
+            loading="lazy"
+          />
+        </div>
+        <div class="right-part-text">
+          <span>Why Choose QWEry</span>
+          <h3>Curated Excellence in Every Journey</h3>
+          <p>
+            We don't just plan trips; we craft experiences that resonate with
+            your soul. Our team of seasoned travel experts handpicks every
+            destination, accommodation, and activity to ensure your journey
+            exceeds expectations.
+          </p>
+          <p>
+            From exclusive access to hidden gems to personalized itineraries
+            that match your pace, we transform ordinary travel into
+            extraordinary adventures that become stories you'll tell for a
+            lifetime.
+          </p>
+          <a href="#tours" class="btn-secondary">Discover Our Tours</a>
+        </div>
+      </section>
+
+      <!-- Tours Section -->
+      <section id="tours" class="tours">
+        <h3>Signature Destinations</h3>
+        <div class="three-image">
+          <img
+            src="../../assets/t1.jpg"
+            alt="Swiss Alps Mountain Adventure - Hiking & Skiing"
+            loading="lazy"
+          />
+          <img
+            src="../../assets/t2.jpg"
+            alt="Moroccan Cultural Heritage - Markets & Traditions"
+            loading="lazy"
+          />
+          <img
+            src="../../assets/t3.jpg"
+            alt="Maldives Island Paradise - Overwater Villas"
+            loading="lazy"
+          />
+        </div>
+        <div class="btn">
+          <a href="#explore" class="btn-primary">Explore All Destinations</a>
+        </div>
+      </section>
+
+      <!-- Culture Section -->
+      <section id="culture" class="culture">
+        <div class="culture-text">
+          <h4>Cultural Immersion</h4>
+          <h3>Connect with Local Traditions</h3>
+          <p>
+            Immerse yourself in the authentic heartbeat of each destination. Our
+            cultural tours go beyond surface-level experiences, offering
+            intimate encounters with local communities, traditional ceremonies,
+            and age-old customs.
+          </p>
+          <p>
+            From participating in ancient rituals to learning traditional crafts
+            from master artisans, discover the soul of each culture through
+            meaningful connections that leave lasting impressions.
+          </p>
+          <a href="#explore" class="btn-secondary">Experience Culture</a>
+        </div>
+        <div class="culture-image">
+          <img
+            src="../../assets/c1.png"
+            alt="Traditional Cultural Ceremony"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- Explore Section -->
+      <section id="explore" class="explore">
+        <div class="explore-content">
+          <div class="explore-text">
+            <h3 class="ready">Ready for Your Next Adventure?</h3>
+            <p>
+              Join thousands of discerning travelers who trust QWEry to
+              transform their travel dreams into reality. Let us craft your
+              perfect journey today.
+            </p>
+          </div>
+
+          <div class="explore-features">
+            <div class="feature">
+              <i class="ri-shield-check-line"></i>
+              <span>Safe & Secure Travel</span>
+            </div>
+            <div class="feature">
+              <i class="ri-customer-service-2-line"></i>
+              <span>24/7 Expert Support</span>
+            </div>
+            <div class="feature">
+              <i class="ri-map-pin-line"></i>
+              <span>Local Expert Guides</span>
+            </div>
+            <div class="feature">
+              <i class="ri-heart-line"></i>
+              <span>Personalized Experiences</span>
+            </div>
+          </div>
+
+          <div class="email">
+            <form id="newsletter-form">
+              <div class="input-group">
+                <input
+                  type="email"
+                  placeholder="Enter your email for exclusive travel deals"
+                  required
+                />
+                <button type="submit" class="btn-submit">Subscribe</button>
+              </div>
+            </form>
+            <p class="form-note">
+              Get early access to limited-time offers, insider travel tips, and
+              curated destination guides delivered to your inbox.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-us-section">
+        <div class="about-content">
+          <div class="about-brand">
+            <h3>QWE<span>ry</span></h3>
+            <p>
+              Your premier travel partner for extraordinary journeys. We believe
+              travel has the power to transform perspectives, create lasting
+              connections, and enrich lives through authentic experiences that
+              go beyond the ordinary.
+            </p>
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram"
+                ><i class="ri-instagram-fill"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="ri-twitter-fill"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="ri-facebook-fill"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="ri-youtube-fill"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="about-links">
+            <div class="link-group">
+              <h4>Destinations</h4>
+              <ul>
+                <li><a href="#">European Capitals</a></li>
+                <li><a href="#">Asian Adventures</a></li>
+                <li><a href="#">African Safaris</a></li>
+                <li><a href="#">Americas Discovery</a></li>
+                <li><a href="#">Pacific Islands</a></li>
+              </ul>
+            </div>
+
+            <div class="link-group">
+              <h4>Experiences</h4>
+              <ul>
+                <li><a href="#">Luxury Escapes</a></li>
+                <li><a href="#">Adventure Tours</a></li>
+                <li><a href="#">Cultural Immersion</a></li>
+                <li><a href="#">Wellness Retreats</a></li>
+                <li><a href="#">Food & Wine Tours</a></li>
+              </ul>
+            </div>
+
+            <div class="link-group">
+              <h4>Support</h4>
+              <ul>
+                <li><a href="#">Travel Planning</a></li>
+                <li><a href="#">Emergency Assistance</a></li>
+                <li><a href="#">Travel Insurance</a></li>
+                <li><a href="#">Booking Terms</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-footer">
+          <p>
+            &copy; 2024 QWEry. All rights reserved. Crafted with
+            <span>❤</span> for discerning travelers.
+          </p>
+          <div class="payment-methods">
+            <i class="ri-visa-line" title="Visa"></i>
+            <i class="ri-mastercard-line" title="Mastercard"></i>
+            <i class="ri-paypal-line" title="PayPal"></i>
+            <i class="ri-apple-pay-line" title="Apple Pay"></i>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>Thank you for choosing QWEry for your travel adventures!</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

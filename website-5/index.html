@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>John Doe - Full Stack Developer & UI/UX Designer</title>
+    <meta
+      name="description"
+      content="Full Stack Developer and UI/UX Designer with 5+ years of experience creating beautiful and functional web applications."
+    />
+    <meta
+      name="keywords"
+      content="web developer, full stack, UI/UX designer, React, Node.js, portfolio"
+    />
+
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+    </div>
+
+    <header id="header">
+      <nav class="container">
+        <a href="#" class="logo" aria-label="Portfolio Home"
+          >Port<span>folio</span></a
+        >
+        <ul class="nav-links" role="navigation" aria-label="Main navigation">
+          <li>
+            <button
+              class="mobile-close-btn"
+              aria-label="Close mobile menu"
+              style="display: none"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button
+          class="mobile-menu-btn"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+      <div class="nav-overlay"></div>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div class="hero-content">
+          <h1>Hi, I'm <span style="color: var(--accent)">John Doe</span></h1>
+          <h2>
+            Full Stack Developer &
+            <span class="typing-text" id="typingText">UI/UX Designer</span>
+          </h2>
+          <div class="cta-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-eye"></i>
+              View My Work
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-envelope"></i>
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="animate-on-scroll">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-content">
+            <div class="about-image">
+              <img
+                src="https://images.unsplash.com/photo-1731484635080-02d822253903?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDgwfHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D"
+                alt="John Doe - Full Stack Developer"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-text">
+              <p>
+                Hello! I'm John, a passionate Full Stack Developer and UI/UX
+                Designer with over 5 years of experience creating beautiful and
+                functional web applications. I specialize in building responsive
+                websites and user-centered designs that deliver exceptional user
+                experiences.
+              </p>
+              <p>
+                My journey in web development started when I was in college, and
+                I've been in love with creating digital experiences ever since.
+                I enjoy solving complex problems and turning ideas into reality
+                through clean and efficient code.
+              </p>
+
+              <div class="skills">
+                <h3>Technical Skills</h3>
+                <div class="skill-item">
+                  <div class="skill-name">
+                    <span>HTML/CSS</span>
+                    <span>95%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="95"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-name">
+                    <span>JavaScript</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="90"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-name">
+                    <span>React</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="85"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-name">
+                    <span>Node.js</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="80"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-name">
+                    <span>UI/UX Design</span>
+                    <span>75%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="75"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="animate-on-scroll">
+        <div class="container">
+          <h2 class="section-title">My Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-img">
+                <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">E-commerce Platform</h3>
+                <p class="project-desc">
+                  A full-featured online store with product management, cart
+                  functionality, and secure payment processing. Built with
+                  modern technologies for optimal performance.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">Stripe</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" aria-label="View E-commerce Platform live demo">
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                  <a href="#" aria-label="View E-commerce Platform source code">
+                    <i class="fab fa-github"></i> Repository
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-img">
+                <i class="fas fa-comments" aria-hidden="true"></i>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Real-time Chat App</h3>
+                <p class="project-desc">
+                  A modern chat application with real-time messaging, user
+                  authentication, and group features. Supports file sharing and
+                  emoji reactions.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Socket.io</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">JWT</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" aria-label="View Chat App live demo">
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                  <a href="#" aria-label="View Chat App source code">
+                    <i class="fab fa-github"></i> Repository
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-img">
+                <i class="fas fa-tasks" aria-hidden="true"></i>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Task Management System</h3>
+                <p class="project-desc">
+                  A productivity app with task prioritization, due dates, and
+                  team collaboration features. Includes analytics and reporting
+                  capabilities.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Vue.js</span>
+                  <span class="tag">Firebase</span>
+                  <span class="tag">Vuex</span>
+                  <span class="tag">PWA</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="#"
+                    aria-label="View Task Management System live demo"
+                  >
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="View Task Management System source code"
+                  >
+                    <i class="fab fa-github"></i> Repository
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="animate-on-scroll">
+        <div class="container">
+          <h2 class="section-title">Services I Offer</h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-laptop-code" aria-hidden="true"></i>
+              </div>
+              <h3 class="service-title">Web Development</h3>
+              <p>
+                Custom website development with clean code and modern best
+                practices for optimal performance and scalability.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+              </div>
+              <h3 class="service-title">Responsive Design</h3>
+              <p>
+                Creating websites that work flawlessly across all devices and
+                screen sizes with pixel-perfect precision.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-paint-brush" aria-hidden="true"></i>
+              </div>
+              <h3 class="service-title">UI/UX Design</h3>
+              <p>
+                User-centered design that enhances usability and creates
+                delightful user experiences through research and testing.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-server" aria-hidden="true"></i>
+              </div>
+              <h3 class="service-title">API Development</h3>
+              <p>
+                Building robust and scalable APIs for your web and mobile
+                applications with comprehensive documentation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="animate-on-scroll">
+        <div class="container">
+          <h2 class="section-title">What Clients Say</h2>
+          <div class="testimonials-container">
+            <article class="testimonial">
+              <p class="testimonial-text">
+                "Working with John was a great experience. He understood our
+                requirements perfectly and delivered a website that exceeded our
+                expectations. His attention to detail and commitment to quality
+                made all the difference."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                </div>
+                <div class="author-info">
+                  <h4>Sarah Johnson</h4>
+                  <p>CEO, TechStart Inc.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <p class="testimonial-text">
+                "John helped us revamp our outdated website into a modern,
+                responsive platform. Our customers love the new design, and
+                we've seen a significant increase in engagement. I highly
+                recommend his services."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                </div>
+                <div class="author-info">
+                  <h4>Michael Brown</h4>
+                  <p>Marketing Director, GrowFast</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="animate-on-scroll">
+        <div class="container">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-container">
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <div>
+                  <h3>Location</h3>
+                  <p>123 Developer Street, Tech City, CA 90210</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>john.doe@example.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <div>
+                  <h3>Phone</h3>
+                  <p>+1 (555) 123-4567</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="fas fa-clock" aria-hidden="true"></i>
+                <div>
+                  <h3>Working Hours</h3>
+                  <p>Monday - Friday: 9AM - 5PM</p>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-status" id="formStatus"></div>
+
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  aria-describedby="name-error"
+                />
+                <span class="error-message" id="name-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  aria-describedby="email-error"
+                />
+                <span class="error-message" id="email-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  aria-describedby="subject-error"
+                />
+                <span class="error-message" id="subject-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  aria-describedby="message-error"
+                ></textarea>
+                <span class="error-message" id="message-error"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="submitBtn">
+                <i class="fas fa-paper-plane"></i>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <a href="#" class="logo" aria-label="Portfolio Home"
+          >Port<span>folio</span></a
+        >
+
+        <div class="social-links">
+          <a href="#" aria-label="GitHub Profile"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="#" aria-label="LinkedIn Profile"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="#" aria-label="Twitter Profile"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="#" aria-label="Instagram Profile"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Dribbble Profile"
+            ><i class="fab fa-dribbble"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 John Doe. All rights reserved. Built with ❤️ and lots of
+            ☕
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

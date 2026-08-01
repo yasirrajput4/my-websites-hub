@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOHN DOE - Digital Solutions & Innovation</title>
+    <meta
+      name="description"
+      content="JOHN DOE - Leading digital solutions provider specializing in web development, app development, and cybersecurity services."
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header id="header">
+      <nav>
+        <ul class="navbar">
+          <li><a href="#hero" onclick="smoothScroll('hero')">Home</a></li>
+          <li>
+            <a href="#services" onclick="smoothScroll('services')">Services</a>
+          </li>
+          <li>
+            <a href="#contact" onclick="smoothScroll('contact')">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="logo">
+        <a href="#hero">JOHN DOE</a>
+      </div>
+
+      <ul class="social_link">
+        <li>
+          <a href="#" title="Facebook" aria-label="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" title="Twitter" aria-label="Twitter"
+            ><i class="fab fa-twitter"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" title="LinkedIn" aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+        </li>
+        <li>
+          <a href="#" title="GitHub" aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+        </li>
+      </ul>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">Digital Solutions That Drive Success</h1>
+        <p class="hero-subtitle">
+          We transform ideas into powerful digital experiences. From web
+          development to cybersecurity, we deliver innovative solutions that
+          help businesses thrive in the digital age.
+        </p>
+        <div class="hero-buttons">
+          <a
+            href="#services"
+            class="btn btn-primary"
+            onclick="smoothScroll('services')"
+          >
+            <i class="fas fa-rocket"></i>
+            Explore Services
+          </a>
+          <a
+            href="#contact"
+            class="btn btn-secondary"
+            onclick="smoothScroll('contact')"
+          >
+            <i class="fas fa-envelope"></i>
+            Get In Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <main id="main">
+      <aside>
+        <ul>
+          <li>
+            <a href="#" onclick="animateClick(this)">
+              <i class="fas fa-project-diagram"></i> Latest Projects
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="animateClick(this)">
+              <i class="fas fa-comments"></i> Client Testimonials
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="animateClick(this)">
+              <i class="fas fa-users"></i> Our Team
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="animateClick(this)">
+              <i class="fas fa-blog"></i> Blog Posts
+            </a>
+          </li>
+          <li>
+            <a href="#" onclick="animateClick(this)">
+              <i class="fas fa-trophy"></i> Awards & Recognition
+            </a>
+          </li>
+        </ul>
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+          alt="Professional team collaboration in modern office"
+          loading="lazy"
+        />
+      </aside>
+
+      <article id="services">
+        <h2>Our Services</h2>
+        <p class="article-p">
+          At JOHN DOE, we're passionate about transforming ideas into digital
+          reality. With over 5 years of experience in the tech industry, we've
+          helped numerous businesses and individuals achieve their digital
+          goals. Our team of expert developers, designers, and digital
+          strategists work together to create innovative solutions that drive
+          growth and success.
+        </p>
+
+        <div class="service-container">
+          <div class="service-box">
+            <div class="image">
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Web Development - Modern responsive website design"
+                loading="lazy"
+              />
+            </div>
+            <div class="image-title">
+              <h3><i class="fas fa-globe"></i> Web Development</h3>
+            </div>
+            <div class="image-desc">
+              <p>
+                We create responsive, modern websites that engage users and
+                drive conversions. Our web development services include custom
+                website design, e-commerce solutions, and web application
+                development using the latest technologies.
+              </p>
+            </div>
+            <div class="call-to-action">
+              <a onclick="handleLearnMore('Web Development')">Learn More</a>
+            </div>
+          </div>
+
+          <div class="service-box">
+            <div class="image">
+              <img
+                src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Mobile App Development - iOS and Android apps"
+                loading="lazy"
+              />
+            </div>
+            <div class="image-title">
+              <h3><i class="fas fa-mobile-alt"></i> App Development</h3>
+            </div>
+            <div class="image-desc">
+              <p>
+                Transform your ideas into powerful mobile applications. We
+                specialize in both iOS and Android development, creating
+                intuitive and feature-rich apps that provide exceptional user
+                experiences.
+              </p>
+            </div>
+            <div class="call-to-action">
+              <a onclick="handleLearnMore('App Development')">Learn More</a>
+            </div>
+          </div>
+
+          <div class="service-box">
+            <div class="image">
+              <img
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Cyber Security - Digital protection and data security"
+                loading="lazy"
+              />
+            </div>
+            <div class="image-title">
+              <h3><i class="fas fa-shield-alt"></i> Cyber Security</h3>
+            </div>
+            <div class="image-desc">
+              <p>
+                Protect your digital assets with our comprehensive cybersecurity
+                solutions. We offer security audits, penetration testing, and
+                implementation of robust security measures to keep your data
+                safe.
+              </p>
+            </div>
+            <div class="call-to-action">
+              <a onclick="handleLearnMore('Cyber Security')">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="150">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="5">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="24">0</div>
+          <div class="stat-label">Hours Support</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2>Get In Touch</h2>
+      <form class="contact-form" onsubmit="handleContactSubmit(event)">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%">
+          <span class="btn-text">Send Message</span>
+          <span class="loading" style="display: none"></span>
+        </button>
+      </form>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>JOHN DOE</h3>
+          <p>
+            Leading digital solutions provider specializing in web development,
+            app development, and cybersecurity services.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Services</h3>
+          <p><a href="#services">Web Development</a></p>
+          <p><a href="#services">App Development</a></p>
+          <p><a href="#services">Cyber Security</a></p>
+        </div>
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p><i class="fas fa-envelope"></i> info@johndoe.com</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-map-marker-alt"></i> Digital Street, Tech City</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2024 JOHN DOE - All Rights Reserved | Crafted with ❤️ for Digital
+        Excellence
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
